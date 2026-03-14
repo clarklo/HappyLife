@@ -1,0 +1,184 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>在北京過生日，也在冬天裡收集一家人的回憶</title>
+  <meta name="description" content="2026/02/24-03/05 北京 10 天 9 夜生日旅行網誌，收錄故宮、圓明園、天壇、八達嶺長城、溫泉與北京環球影城的冬日回憶。">
+  <style>
+    :root {
+      --bg: #f3ecdf;
+      --paper: rgba(255, 251, 246, 0.96);
+      --ink: #2d231b;
+      --muted: #6d5c4f;
+      --accent: #8b2f23;
+      --accent-2: #cc8750;
+      --edge: rgba(45, 35, 27, 0.12);
+      --shadow: 0 24px 80px rgba(64, 45, 28, 0.16);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); font-family: "Microsoft JhengHei", "PingFang TC", "Noto Serif TC", serif; line-height: 1.9; background: radial-gradient(circle at top left, rgba(204, 135, 80, 0.24), transparent 26%), radial-gradient(circle at top right, rgba(139, 47, 35, 0.16), transparent 24%), linear-gradient(180deg, #efe4d1 0%, #f8f4ed 42%, #f2ece2 100%); }
+    a { color: inherit; }
+    .hero { padding: 32px 18px 48px; }
+    .frame { width: min(var(--max), calc(100% - 28px)); margin: 0 auto; }
+    .hero-shell { position: relative; overflow: hidden; border-radius: 30px; box-shadow: var(--shadow); min-height: 76vh; background: #211814; }
+    .hero-shell::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(180deg, rgba(25, 19, 15, 0.22), rgba(25, 19, 15, 0.68)), url("P_20260228_145005.jpg"); background-size: cover; background-position: center center; transform: scale(1.02); }
+    .hero-content { position: relative; z-index: 1; display: grid; align-content: end; min-height: 76vh; padding: 42px 26px; color: #fffaf3; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; width: fit-content; padding: 7px 12px; border-radius: 999px; background: rgba(255, 250, 243, 0.14); border: 1px solid rgba(255, 250, 243, 0.2); backdrop-filter: blur(10px); font-size: 0.92rem; letter-spacing: 0.08em; }
+    h1 { max-width: 760px; margin: 18px 0 14px; font-size: clamp(2.4rem, 6vw, 4.8rem); line-height: 1.08; letter-spacing: 0.02em; text-shadow: 0 12px 30px rgba(0, 0, 0, 0.18); }
+    .lead { max-width: 760px; margin: 0; font-size: 1.08rem; color: rgba(255, 250, 243, 0.9); }
+    .meta { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 24px 0 0; list-style: none; }
+    .meta li { padding: 9px 13px; border-radius: 999px; background: rgba(255, 250, 243, 0.12); border: 1px solid rgba(255, 250, 243, 0.18); backdrop-filter: blur(10px); font-size: 0.94rem; }
+    .hero-strip { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 0 26px 26px; }
+    .hero-strip img { width: 100%; height: 140px; object-fit: cover; border-radius: 18px; border: 1px solid rgba(255, 250, 243, 0.18); box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16); }
+    main { width: min(var(--max), calc(100% - 28px)); margin: 0 auto 72px; }
+    article { background: var(--paper); border: 1px solid var(--edge); border-radius: 30px; box-shadow: var(--shadow); padding: 34px 22px 44px; backdrop-filter: blur(6px); }
+    .intro-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; align-items: start; margin-bottom: 30px; }
+    .note-card { padding: 22px; border-radius: 22px; background: linear-gradient(135deg, rgba(139, 47, 35, 0.07), rgba(204, 135, 80, 0.08)); border: 1px solid rgba(139, 47, 35, 0.1); }
+    h2 { margin: 0 0 14px; font-size: clamp(1.4rem, 2.6vw, 2.2rem); line-height: 1.25; }
+    h3 { margin: 0; font-size: 1.2rem; line-height: 1.3; }
+    p { margin: 0 0 16px; font-size: 1.02rem; }
+    .timeline { margin: 0; padding-left: 1.15rem; color: var(--muted); }
+    .timeline li + li { margin-top: 8px; }
+    .callout { padding: 18px 18px 4px; border-radius: 20px; background: rgba(255, 255, 255, 0.74); border: 1px solid var(--edge); }
+    .album-intro { margin: 14px 0 0; color: var(--muted); }
+    .day-block + .day-block { margin-top: 30px; padding-top: 26px; border-top: 1px dashed rgba(45, 35, 27, 0.16); }
+    .day-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: end; margin-bottom: 14px; }
+    .day-meta { color: var(--muted); font-size: 0.95rem; }
+    .day-summary { margin: 0 0 16px; color: var(--muted); }
+    .day-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    figure { margin: 0; border-radius: 18px; overflow: hidden; background: #fff; border: 1px solid var(--edge); box-shadow: 0 14px 30px rgba(75, 55, 35, 0.08); transition: transform 160ms ease, box-shadow 160ms ease; }
+    figure:hover { transform: translateY(-2px); box-shadow: 0 18px 34px rgba(75, 55, 35, 0.14); }
+    .thumb { width: 100%; height: 230px; object-fit: cover; display: block; background: #ddd3c6; cursor: zoom-in; }
+    figcaption { padding: 10px 12px 12px; color: var(--muted); font-size: 0.85rem; word-break: break-all; }
+    .footer-note { margin-top: 28px; text-align: center; color: var(--muted); font-size: 0.94rem; }
+    .lightbox { position: fixed; inset: 0; display: none; place-items: center; padding: 24px; background: rgba(14, 10, 8, 0.82); backdrop-filter: blur(8px); z-index: 999; }
+    .lightbox.open { display: grid; }
+    .lightbox-panel { position: relative; max-width: min(1200px, 100%); max-height: 100%; display: grid; gap: 12px; justify-items: center; }
+    .lightbox img { max-width: 100%; max-height: min(82vh, 1000px); border-radius: 20px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); background: #111; }
+    .lightbox-caption { color: #f8f0e7; font-size: 0.95rem; text-align: center; word-break: break-all; }
+    .lightbox-close { position: absolute; top: -10px; right: -2px; border: 0; width: 42px; height: 42px; border-radius: 999px; background: rgba(255, 250, 243, 0.92); color: #231914; font-size: 1.5rem; cursor: pointer; box-shadow: 0 8px 22px rgba(0,0,0,0.24); }
+    @media (max-width: 980px) { .intro-grid, .day-grid { grid-template-columns: 1fr 1fr; } .hero-strip { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 720px) { .hero { padding-top: 14px; } .hero-shell, article { border-radius: 22px; } .hero-content { min-height: 68vh; padding: 28px 18px; } .hero-strip { padding: 0 18px 18px; } .hero-strip img { height: 100px; border-radius: 14px; } main { margin-bottom: 52px; } article { padding: 24px 16px 30px; } .intro-grid, .day-grid { grid-template-columns: 1fr; } .thumb { height: 250px; } .lightbox { padding: 14px; } }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="frame hero-shell">
+      <div class="hero-content">
+        <div class="eyebrow">北京 10 天 9 夜生日旅行</div>
+        <h1>在北京過生日，也在冬天裡收集一家人的回憶</h1>
+        <p class="lead">從故宮、圓明園、天壇，到雪中的八達嶺長城，再一路住進溫泉飯店與北京環球影城附近，這趟旅程不只是慶生，更像是把一家人的冬日回憶慢慢裝滿。</p>
+        <ul class="meta">
+          <li>旅行日期｜2026/02/24 - 2026/03/05</li>
+          <li>旅行地點｜北京</li>
+          <li>主題｜生日旅行、親子旅行、冬季遊記</li>
+        </ul>
+      </div>
+      <div class="hero-strip">
+        <img src="P_20260227_130910.jpg" alt="北京旅程精選照片 1">
+        <img src="P_20260228_145005.jpg" alt="北京旅程精選照片 2">
+        <img src="P_20260304_185927.jpg" alt="北京旅程精選照片 3">
+        <img src="P_20260225_153921.jpg" alt="北京旅程精選照片 4">
+      </div>
+    </div>
+  </header>
+  <main>
+    <article>
+      <section class="intro-grid">
+        <div>
+          <h2>這是一趟把歷史、雪景、溫泉和陪伴都收進去的旅行</h2>
+          <p>今年的生日，我們沒有留在熟悉的日常，而是把行李收好，飛往北京，展開一趟 10 天 9 夜的家庭旅行。這段路線很完整，從北京市區一路延伸到八達嶺、昌平，再到環球影城，像是一層一層打開北京不同的性格。</p>
+          <p>前半段是歷史和城市感，故宮、圓明園、天壇讓人把步伐慢下來；中段則是移動到長城附近，剛好遇上雪景，讓整趟旅程突然有了最難忘的高光；最後兩天用環球影城收尾，替這趟生日旅行留下最熱鬧也最有笑聲的片段。</p>
+        </div>
+        <div class="note-card">
+          <h3>行程摘要</h3>
+          <ol class="timeline">
+            <li>02/24 抵達北京，入住費爾蒙。</li>
+            <li>02/25 前往故宮。</li>
+            <li>02/26 走訪圓明園、天壇。</li>
+            <li>02/27 移動至八達嶺皇冠假日。</li>
+            <li>02/28 八達嶺長城、居庸關，遇見雪景。</li>
+            <li>03/01 前往樂多港萬豪。</li>
+            <li>03/02 泡湯後移動到環球影城附近。</li>
+            <li>03/03 北京環球影城 0.5 日。</li>
+            <li>03/04 北京環球影城 1 日。</li>
+            <li>03/05 返台。</li>
+          </ol>
+        </div>
+      </section>
+      <section class="callout">
+        <h2>完整相簿版網誌</h2>
+        <p class="album-intro">以下已盡量放入這趟旅程的照片，並依日期分組排列。檔案檢查後沒有完全相同內容的重複照片，因此相簿保留了所有旅程照。點照片可以放大檢視。</p>
+      </section>
+      <div id="album-root"></div>
+      <p class="footer-note">若要直接上傳到網站，請將本 HTML 和同資料夾中的圖片一起部署。若想只上傳單一檔案，可使用同資料夾內另存的「單檔版」HTML。</p>
+    </article>
+  </main>
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-panel">
+      <button class="lightbox-close" id="lightboxClose" aria-label="關閉">×</button>
+      <img id="lightboxImage" src="" alt="放大檢視圖片">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+  <script>
+    const albumByDay = [{"Summary":"出發、抵達、入住費爾蒙，替這趟生日旅行揭開序幕。","Title":"02/24 抵達北京","Files":["P_20260224_115715.jpg"]},{"Summary":"走進故宮，在紅牆、宮門與殿宇之間，正式打開北京的歷史感。","Title":"02/25 故宮日","Files":["P_20260225_102857.jpg","P_20260225_151809.jpg","P_20260225_151816.jpg","P_20260225_152504.jpg","P_20260225_152534.jpg","P_20260225_152544.jpg","P_20260225_152722.jpg","P_20260225_153254.jpg","P_20260225_153308.jpg","P_20260225_153921.jpg","P_20260225_154100.jpg","P_20260225_155231.jpg","P_20260225_155239.jpg","P_20260225_163115.jpg","P_20260225_165114.jpg","P_20260225_165158.jpg","P_20260225_165221.jpg","P_20260225_195142.jpg","P_20260225_235643.jpg"]},{"Summary":"從故宮的宏大轉向冬日北京的清冷與靜謐，旅程開始更有層次。","Title":"02/26 圓明園與天壇","Files":["P_20260226_004304.jpg","P_20260226_160707.jpg","P_20260226_160738.jpg","P_20260226_160752.jpg","P_20260226_160810.jpg","P_20260226_161220.jpg","P_20260226_161233.jpg","P_20260226_161241.jpg","P_20260226_161242.jpg","P_20260226_163049.jpg","P_20260226_163428.jpg","P_20260226_163536.jpg","P_20260226_163803.jpg","P_20260226_163947.jpg","P_20260226_164636.jpg","P_20260226_164637.jpg","P_20260226_164655.jpg","P_20260226_164658.jpg","P_20260226_164900.jpg","P_20260226_165030.jpg","P_20260226_165238.jpg","P_20260226_194715.jpg"]},{"Summary":"移動到長城附近的飯店，旅程節奏慢下來，也為隔天雪中的長城做準備。","Title":"02/27 前往八達嶺","Files":["P_20260227_130834.jpg","P_20260227_130910.jpg","P_20260227_131210.jpg","P_20260227_131441.jpg","P_20260227_131638.jpg","P_20260227_131645.jpg","P_20260227_131646.jpg","P_20260227_131658.jpg","P_20260227_131659.jpg","P_20260227_131915.jpg","P_20260227_131918.jpg","P_20260227_131924.jpg","P_20260227_184808.jpg"]},{"Summary":"這趟旅行最難忘的一天，八達嶺與居庸關在雪裡顯得格外壯闊。","Title":"02/28 雪中的長城","Files":["P_20260228_133802.jpg","P_20260228_142704.jpg","P_20260228_143645.jpg","P_20260228_143723.jpg","P_20260228_143740.jpg","P_20260228_144820.jpg","P_20260228_144930.jpg","P_20260228_145005.jpg","P_20260228_150858.jpg","P_20260228_150914.jpg","P_20260228_153830.jpg","P_20260228_154818.jpg","P_20260228_160116.jpg","P_20260228_160141.jpg","P_20260228_164441.jpg","P_20260228_182351.jpg","P_20260228_193000.jpg"]},{"Summary":"在移動與景點之間安排飯店休息，讓冬季旅行多了一段舒服的留白。","Title":"03/01 樂多港萬豪","Files":["P_20260301_134002.jpg","P_20260301_134012.jpg","P_20260301_134015.jpg","P_20260301_134017.jpg","P_20260301_160234.jpg","P_20260301_181254.jpg","P_20260301_181258.jpg"]},{"Summary":"泡湯、用餐、換飯店，把旅程自然銜接到最後兩天的環球影城。","Title":"03/02 移動到環球影城附近","Files":["P_20260302_003902.jpg","P_20260302_004227.jpg","P_20260302_152447.jpg","P_20260302_183417.jpg","P_20260302_192736.jpg"]},{"Summary":"先用半天熟悉園區，保留體力，也讓快樂慢慢升溫。","Title":"03/03 環球影城 0.5 日","Files":["P_20260303_142224.jpg","P_20260303_142318.jpg","P_20260303_142536.jpg","P_20260303_142542.jpg","P_20260303_142544.jpg","P_20260303_142604.jpg","P_20260303_142605.jpg","P_20260303_142936.jpg","P_20260303_142942.jpg","P_20260303_142943.jpg","P_20260303_142944.jpg","P_20260303_142947.jpg","P_20260303_143706.jpg","P_20260303_143710.jpg","P_20260303_143916.jpg","P_20260303_160109.jpg","P_20260303_160150.jpg","P_20260303_160345.jpg","P_20260303_160346.jpg","P_20260303_161202.jpg","P_20260303_161209.jpg","P_20260303_161224.jpg","P_20260303_161237.jpg"]},{"Summary":"用最熱鬧的一天替北京生日旅行收尾，孩子的笑容就是最好的句點。","Title":"03/04 環球影城 1 日","Files":["P_20260304_174254.jpg","P_20260304_174322.jpg","P_20260304_174324.jpg","P_20260304_174325.jpg","P_20260304_185326.jpg","P_20260304_185815.jpg","P_20260304_185821.jpg","P_20260304_185846.jpg","P_20260304_185848.jpg","P_20260304_185927.jpg","P_20260304_190515.jpg","P_20260304_191035.jpg","P_20260304_193611.jpg","P_20260304_193624.jpg","P_20260304_193633.jpg"]}];
+    const albumRoot = document.getElementById('album-root');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+    albumByDay.forEach((day) => {
+      const block = document.createElement('section');
+      const files = day.Files || day.files || [];
+      const dayTitle = day.Title || day.title || '';
+      const daySummary = day.Summary || day.summary || '';
+      block.className = 'day-block';
+      const head = document.createElement('div');
+      head.className = 'day-head';
+      const title = document.createElement('h2');
+      title.textContent = dayTitle;
+      const meta = document.createElement('div');
+      meta.className = 'day-meta';
+      meta.textContent = String(files.length) + ' 張照片';
+      head.appendChild(title);
+      head.appendChild(meta);
+      block.appendChild(head);
+      const summary = document.createElement('p');
+      summary.className = 'day-summary';
+      summary.textContent = daySummary;
+      block.appendChild(summary);
+      const grid = document.createElement('div');
+      grid.className = 'day-grid';
+      files.forEach((file) => {
+        const figure = document.createElement('figure');
+        const image = document.createElement('img');
+        const caption = document.createElement('figcaption');
+        const fileName = file.name || file;
+        const fileSrc = file.src || file;
+        image.className = 'thumb';
+        image.src = fileSrc;
+        image.alt = dayTitle + ' - ' + fileName;
+        image.loading = 'lazy';
+        image.dataset.full = fileSrc;
+        image.dataset.caption = dayTitle + '｜' + fileName;
+        caption.textContent = fileName;
+        image.addEventListener('click', () => openLightbox(image.dataset.full, image.dataset.caption));
+        figure.appendChild(image);
+        figure.appendChild(caption);
+        grid.appendChild(figure);
+      });
+      block.appendChild(grid);
+      albumRoot.appendChild(block);
+    });
+    function openLightbox(src, caption) { lightboxImage.src = src; lightboxCaption.textContent = caption; lightbox.classList.add('open'); lightbox.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; }
+    function closeLightbox() { lightbox.classList.remove('open'); lightbox.setAttribute('aria-hidden', 'true'); lightboxImage.src = ''; document.body.style.overflow = ''; }
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (event) => { if (event.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (event) => { if (event.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox(); });
+  </script>
+</body>
+</html>
